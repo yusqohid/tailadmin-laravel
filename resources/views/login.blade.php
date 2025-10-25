@@ -8,7 +8,7 @@
     />
     <meta http-equiv="X-UA-Compatible" content="ie=edge" />
     <title>Sign In| TailAdmin - Tailwind CSS Admin Dashboard Template</title>
-  <link rel="icon" href="favicon.ico"><link href="{{ asset('tailadmin/style.css') }}" rel="stylesheet"></head>
+  <link rel="icon" href="{{ asset('tailadmin/favicon.ico') }}"><link href="{{ asset('tailadmin/style.css') }}" rel="stylesheet"></head>
   <body
     x-data="{ page: 'comingSoon', 'loaded': true, 'darkMode': false, 'stickyMenu': false, 'sidebarToggle': false, 'scrollTop': false }"
     x-init="
@@ -38,7 +38,7 @@
         <div class="flex flex-col flex-1 w-full lg:w-1/2">
           <div class="w-full max-w-md pt-10 mx-auto">
             <a
-              href="index.html"
+              href="{{ asset('tailadmin/index.html') }}"
               class="inline-flex items-center text-sm text-gray-500 transition-colors hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-300"
             >
               <svg
@@ -294,8 +294,8 @@
 </div>
 
             <div class="flex flex-col items-center max-w-xs">
-              <a href="index.html" class="block mb-4">
-                <img src="src/images/logo/auth-logo.svg" alt="Logo" />
+              <a href="{{ asset('tailadmin/index.html') }}" class="block mb-4">
+                <img src="{{ asset('tailadmin/src/images/logo/auth-logo.svg') }}" alt="Logo" />
               </a>
               <p class="text-center text-gray-400 dark:text-white/60">
                 Free and Open-Source Tailwind CSS Admin Dashboard Template
