@@ -10,7 +10,7 @@
         eCommerce Dashboard | TailAdmin - Tailwind CSS Admin Dashboard Template
     </title>
     <link rel="icon" href="favicon.ico">
-    <link href="style.css" rel="stylesheet">
+    <link href="{{ asset('tailadmin/style.css')  }}" rel="stylesheet">
 </head>
 
 <body x-data="{ page: 'ecommerce', 'loaded': true, 'darkMode': false, 'stickyMenu': false, 'sidebarToggle': false, 'scrollTop': false }" x-init="darkMode = JSON.parse(localStorage.getItem('darkMode'));
@@ -1807,7 +1807,7 @@ $watch('darkMode', value => localStorage.setItem('darkMode', JSON.stringify(valu
         <!-- ===== Content Area End ===== -->
     </div>
     <!-- ===== Page Wrapper End ===== -->
-    <script defer src="bundle.js"></script>
+    <script defer src="{{asset('tailadmin/bundle.js') }}"></script>
 </body>
 
 </html>
